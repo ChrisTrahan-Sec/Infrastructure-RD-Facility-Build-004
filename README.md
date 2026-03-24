@@ -32,3 +32,5 @@ To facilitate deployment within a residential-integrated lab environment, the 45
 
 ### **Facility Capability Statement**
 *This facility demonstrates the structural engineering and industrial networking capabilities required for specialized Defense and Advanced Manufacturing R&D contracts. For inquiries regarding Human-in-the-Loop AI training and high-precision autonomous system testing, contact [Your LLC Name].*
+### **Technical Fabrication Proof: XHM-Series Structural Cut Plan**
+![Cabinet Cut Plan](./media/cut-plan-schematic.png)
